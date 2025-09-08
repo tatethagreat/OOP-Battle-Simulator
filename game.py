@@ -11,8 +11,13 @@ def main():
 
     # Create goblins ༼ ºل͟º ༽ ༼ ºل͟º ༽ ༼ ºل͟º ༽
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     goblins = [Goblin(f"Goblin {i+1}") for i in range(3)]
 
+=======
+    goblins = [Goblin(f"Barrel Goblin {i+1}", "green") for i in range(3)]
+    boss=Enemy("Goblin King")
+>>>>>>> Stashed changes
 =======
     goblins = [Goblin(f"Barrel Goblin {i+1}", "green") for i in range(3)]
     boss=Enemy("Goblin King")
@@ -39,6 +44,7 @@ def main():
             if goblin.is_alive():
                 damage = goblin.attack()
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
                 print(f"{goblin.name} attacks hero for {damage} damage!")
                 hero.receive_damage(damage)
 
@@ -54,6 +60,16 @@ def main():
 
     # Determine outcome
     if hero.is_alive():
+=======
+                print(f"{goblin.name} attacks Miner for {damage} damage!")
+
+
+    if hero.is_alive():
+        print(f"\nThe Miner has defeated all the goblins! ༼ ᕤ◕◡◕ ༽ᕤ")
+
+    # Determine outcome
+    if hero.is_alive():
+>>>>>>> Stashed changes
         print("Time for the boss fight!")
         boss=boss("Prince")
         while hero.is_alive() and boss.is_alive():
@@ -71,6 +87,9 @@ def main():
             damage = boss.attack()
             print(f"{boss.name} attacks Miner for {damage} damage!")
             hero.receive_damage(damage)
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     else:
         print(f"\nThe hero has been defeated. Game Over. (｡•́︿•̀｡)")
